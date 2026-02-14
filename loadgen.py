@@ -81,7 +81,7 @@ if __name__ == "__main__":
 # For each process, it picks a random start delay and a random duration using the seeded random number generator.
 # Launch processes:
 # It creates one thread per process. Each thread sleeps for its assigned start delay, then records the actual wall‑clock start time.
-# Then it runs a subprocess that burns CPU for the required duration. On macOS (your current environment) it uses time.sleep(duration) as a placeholder because time.sleep doesn’t actually load the CPU, but it lets you test the threading and logging logic. On Linux (later) you’ll replace that with a real CPU‑bound command (e.g., stress-ng).
+# Then it runs a subprocess that burns CPU for the required duration. On macOS it uses time.sleep(duration) as a placeholder because time.sleep doesn’t actually load the CPU, but it lets you test the threading and logging logic. On Linux (later) you’ll replace that with a real CPU‑bound command (e.g., stress-ng).
 # After the subprocess finishes, it records the actual end time.
 # All records are stored in a thread‑safe list.
 # Log the results:
